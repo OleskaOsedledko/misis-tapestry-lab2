@@ -1,0 +1,22 @@
+{
+  "variant": 54,
+  "nodes": 1050,
+  "failure_percent": 8,
+  "requests": 17950,
+  "seed": 54026,
+  "hex_digits": 4,
+  "ring_radius": 2,
+  "extra_edges_per_node": 2,
+  "edge_ms": 5,
+  "timeout_ms": 200,
+  "ttl": 5,
+  "duration_s": 600,
+  "interval_s": 10,
+  "refresh_s": 30,
+  "churn_start_s": 100,
+  "churn_rotate": 21,
+  "mass_start_s": 300,
+  "mass_end_s": 420,
+  "baseline_s": 60,
+  "recovery_margin_pp": 2.0
+}
